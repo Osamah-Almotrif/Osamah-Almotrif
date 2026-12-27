@@ -17,7 +17,7 @@ I build web apps and small tools that solve problems I face every day.
 | :-- | :-- | :-- |
 | **[Salati](https://salati.dev)** | Prayer tracker that works offline, with prayer times, notifications and Qibla | JavaScript, PWA, Netlify |
 | **Jisr**&nbsp;(private) | Moves photos, files and text between my phone and PC | Node.js, JavaScript |
-| **Ghanima**&nbsp;(private) | Browser extension that tells me about free games | JavaScript |
+| **[Ghanima](https://github.com/Osamah-Almotrif/Ghanima)** | Browser extension that tells me about free games | JavaScript |
 
 ---
 

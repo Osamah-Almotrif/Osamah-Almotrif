@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Osamah</h1>
+<h1 align="center">Hi, I'm Osamah Almotrif</h1>
 
 <h3 align="center">Information Systems Student</h3>
 
